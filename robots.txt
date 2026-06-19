@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://brandwarner7.github.io/portal-igamesport-com/sitemap.xml
